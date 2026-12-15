@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Saddar Study Library – Library in a Bungalow | Hyderabad, Sindh</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#eef2ee;--card:#fff;--ink:#16241e;--mute:#53645b;--g:#1f5c4a;--y:#e0a82e;--line:#cfdad3;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a15;--card:#172721;--ink:#e8f0eb;--mute:#9db0a5;--g:#5cc2a0;--y:#f0bd4a;--line:#2b4137;--on:#0f1a15;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a15;--card:#172721;--ink:#e8f0eb;--mute:#9db0a5;--g:#5cc2a0;--y:#f0bd4a;--line:#2b4137;--on:#0f1a15;color-scheme:dark}
+html{scroll-padding-top:calc(60px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#1f5c4a;z-index:30}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;margin:0}
+.w{max-width:960px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#1f5c4a;color:#fff}
+nav .w{display:flex;align-items:center;gap:6px;overflow-x:auto;height:56px;white-space:nowrap}
+nav b{font-family:"Young Serif",serif;font-weight:400;margin-right:auto;font-size:1.1rem}
+nav a{color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-size:.95rem}
+nav a:hover{background:rgba(255,255,255,.16)}
+.hero{background:#1f5c4a;color:#fff;padding:60px 0 0;border-bottom:8px solid var(--y)}
+.hero h1{font-size:clamp(2.3rem,8vw,4rem);line-height:1.05;max-width:14ch}
+.hero p{max-width:50ch;margin:16px 0 20px}
+.st{display:inline-block;padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.16);font-weight:700;margin-right:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:0;margin-top:38px;background:rgba(0,0,0,.22)}
+.stats div{padding:16px 18px}
+.stats b{display:block;font:1.7rem "Young Serif",serif}
+section{padding:46px 0}
+section.alt{background:var(--card);border-block:1px solid var(--line)}
+h2{font-size:2rem;margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 22px;max-width:56ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--y);border-radius:6px;padding:18px}
+.alt .c{background:var(--bg)}
+.c h3{font-size:1.2rem;margin-bottom:6px}
+.c p{margin:0;color:var(--mute)}
+.c small{color:var(--g);font-weight:700}
+.tl{border-left:3px solid var(--g);padding-left:16px;display:grid;gap:14px;max-width:62ch}
+.tl b{color:var(--g)}
+button,.btn{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:6px;padding:11px 18px;background:var(--g);color:var(--on);text-decoration:none;display:inline-block}
+.hero .btn{background:var(--y);color:#3a2600}
+button.o{background:none;color:var(--g);border:1px solid var(--g);padding:7px 14px}
+button.o[aria-pressed="true"]{background:var(--g);color:var(--on)}
+button:disabled{opacity:.5}
+input,select,textarea{font:inherit;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.alt input,.alt select,.alt textarea{background:var(--card)}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.row input{flex:1;min-width:200px}
+.plan{text-align:left}
+.plan .p{font:1.8rem "Young Serif",serif;color:var(--g);margin:6px 0}
+.plan ul{padding-left:18px;margin:8px 0 0;color:var(--mute)}
+.plan.f{border-top-color:var(--g);outline:2px solid var(--g)}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--mute)}
+blockquote{margin:0}
+.q p{font-family:"Young Serif",serif;font-size:1.1rem;color:var(--ink)}
+#ans,#ok{margin-top:14px;white-space:pre-wrap;background:var(--bg);border-left:5px solid var(--g);padding:14px;border-radius:4px}
+form.f{display:grid;gap:12px;max-width:520px}
+label{display:grid;gap:4px;font-weight:500;font-size:.95rem}
+.note{color:var(--mute);font-size:.9rem}
+footer{background:#16241e;color:#c9d6ce;padding:28px 0 50px;font-size:.92rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<nav><div class="w"><b>Saddar Study Library</b><a href="#collections">Collections</a><a href="#catalogue">Books</a><a href="#programs">Programmes</a><a href="#plans">Membership</a><a href="#librarian">Ask AI</a><a href="#visit">Visit</a></div></nav>
+
+<header class="hero"><div class="w">
+<h1>A library in a bungalow</h1>
+<p>Quiet verandas, shelves of well-read books and a desk waiting for you, in the heart of Saddar, Hyderabad, Sindh.</p>
+<span class="st" id="st">Checking hours…</span><a class="btn" href="#catalogue">Browse the books</a>
+<div class="stats"><div><b>12,000+</b>books</div><div><b>60</b>study desks</div><div><b>3</b>generations of readers</div><div><b>9 to 10</b>open daily</div></div>
+</div></header>
+
+<section id="collections"><div class="w">
+<h2>Our collections</h2><p class="sub">Six rooms, each with its own shelves and its own quiet.</p>
+<div class="grid" id="cg"></div>
+</div></section>
+
+<section id="catalogue" class="alt"><div class="w">
+<h2>Book catalogue</h2><p class="sub">Search the shelves or filter by subject.</p>
+<div class="row"><input id="s" type="search" placeholder="Search title or author" aria-label="Search books"></div>
+<div class="row" id="fl" role="group" aria-label="Subjects"></div>
+<div class="grid" id="bg"></div>
+</div></section>
+
+<section id="story"><div class="w">
+<h2>Our story</h2>
+<div class="tl">
+<p><b>The bungalow.</b> It began as a family home on Civil Lines, with a front room full of books that neighbours borrowed.</p>
+<p><b>The first reading room.</b> The family opened the veranda to students who had nowhere quiet to study.</p>
+<p><b>The growing shelves.</b> Gifts from teachers and retired professors filled new rooms, one collection at a time.</p>
+<p><b>Today.</b> Three generations of readers still come here, and the shelves keep growing.</p>
+</div></div></section>
+
+<section id="programs" class="alt"><div class="w">
+<h2>Programmes and events</h2><p class="sub">Free for members, open to everyone on the first Saturday of each month.</p>
+<div class="grid">
+<div class="c"><small>Every Saturday</small><h3>Exam Study Circle</h3><p>Matric and intermediate students revise together with a volunteer teacher.</p></div>
+<div class="c"><small>Every Sunday</small><h3>Story Hour</h3><p>Stories in Sindhi, Urdu and English for children under 12.</p></div>
+<div class="c"><small>First Friday</small><h3>Book Club</h3><p>One book, one evening, and plenty of tea. New readers welcome.</p></div>
+<div class="c"><small>Monthly</small><h3>Career Talks</h3><p>Doctors, engineers and teachers share how they got started.</p></div>
+</div></div></section>
+
+<section id="plans"><div class="w">
+<h2>Membership</h2><p class="sub">Choose how often you study with us.</p>
+<div class="grid" id="pg"></div>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2>What readers say</h2>
+<div class="grid">
+<div class="c q"><blockquote><p>The quiet desk on the veranda helped me finish my entire inter syllabus.</p></blockquote><small>Sample reader, FSc student</small></div>
+<div class="c q"><blockquote><p>My son now asks to go to story hour every Sunday.</p></blockquote><small>Sample reader, parent</small></div>
+<div class="c q"><blockquote><p>The old Sindhi poetry shelf alone is worth the visit.</p></blockquote><small>Sample reader, teacher</small></div>
+</div></div></section>
+
+<section id="librarian"><div class="w">
+<h2>Ask the Librarian</h2><p class="sub">Stuck on a topic? Our AI librarian gives a quick explanation and suggests what to read next.</p>
+<div class="row"><input id="q" placeholder="e.g. Explain photosynthesis simply" aria-label="Your question" autocomplete="off"><button id="b" type="button">Ask</button></div>
+<div id="ans" hidden></div><p class="note" id="nt"></p>
+</div></section>
+
+<section id="faq" class="alt"><div class="w">
+<h2>Questions</h2>
+<div id="fq"></div>
+</div></section>
+
+<section id="visit"><div class="w">
+<h2>Visit us</h2>
+<p class="sub">Civil Lines, Saddar, Hyderabad, Sindh. Open daily, 9 AM to 10 PM.</p>
+<form class="f" id="vf">
+<label>Your name<input id="vn" autocomplete="name"></label>
+<label>Interested in<select id="vp"><option>Day pass</option><option>Monthly desk</option><option>Student plan</option><option>Programmes</option></select></label>
+<label>Message<textarea id="vm" rows="3"></textarea></label>
+<button type="submit">Send enquiry</button>
+</form>
+<div id="ok" hidden></div>
+</div></section>
+<footer><div class="w">The Saddar Study Library. Sample details: replace the name, address, hours and prices with your own.</div></footer>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+var COL=[["Science and Mathematics","Textbooks, solved problems and lab guides."],["Urdu and Sindhi Literature","Poetry, novels and essays from our region."],["Exam Preparation","Past papers and revision notes."],["Children’s Corner","Picture books and first readers."],["History and Culture","Sindh, South Asia and the wider world."],["Computers and Careers","Coding basics, English and career guides."]];
+var BK=[["Physics for Matric","Science","Textbook"],["Algebra Made Simple","Math","Workbook"],["Chemistry Lab Guide","Science","Guide"],["Shah Jo Risalo","Literature","Poetry"],["Bang-e-Dra","Literature","Poetry"],["Past Papers: Inter Part 1","Exams","Papers"],["English Grammar in Use","Language","Textbook"],["Stories from Sindh","Children","Stories"],["Discovery of India","History","History"],["Learn Python Step by Step","Computers","Guide"],["Biology Revision Notes","Exams","Notes"],["Picture Atlas of the World","Children","Atlas"]];
+var PL=[["Day pass","Rs 200 / day",["One desk for the day","Tea corner access"]],["Monthly desk","Rs 3,000 / month",["Your own reserved desk","All programmes included","Borrow 3 books"],1],["Student plan","Rs 1,800 / month",["Open desks","Study circles","Student ID needed"]]];
+var FQ=[["Do I need a membership to enter?","No. You can buy a day pass at the front desk, and reading in the veranda garden is free."],["Can I borrow books?","Monthly members can borrow up to 3 books for two weeks."],["Is there a quiet area?","Yes. The back rooms are completely silent, and the front veranda is for group study."],["Do you have Wi-Fi?","Yes, free Wi-Fi is available for members."]];
+var cat="All";
+COL.forEach(function(c){var d=document.createElement("div");d.className="c";var h=document.createElement("h3");h.textContent=c[0];var p=document.createElement("p");p.textContent=c[1];d.append(h,p);$("cg").append(d)});
+PL.forEach(function(x){var d=document.createElement("div");d.className="c plan"+(x[3]?" f":"");var h=document.createElement("h3");h.textContent=x[0];var p=document.createElement("div");p.className="p";p.textContent=x[1];var u=document.createElement("ul");x[2].forEach(function(t){var l=document.createElement("li");l.textContent=t;u.append(l)});d.append(h,p,u);$("pg").append(d)});
+FQ.forEach(function(x){var d=document.createElement("details");var s=document.createElement("summary");s.textContent=x[0];var p=document.createElement("p");p.textContent=x[1];d.append(s,p);$("fq").append(d)});
+function cats(){var f=$("fl");f.textContent="";["All"].concat(BK.map(function(b){return b[1]}).filter(function(v,i,a){return a.indexOf(v)===i})).forEach(function(c){var b=document.createElement("button");b.type="button";b.className="o";b.textContent=c;b.setAttribute("aria-pressed",c===cat);b.onclick=function(){cat=c;cats();books()};f.append(b)})}
+function books(){var t=$("s").value.trim().toLowerCase(),g=$("bg");g.textContent="";var n=0;
+BK.forEach(function(b){if(cat!=="All"&&b[1]!==cat)return;if(t&&b[0].toLowerCase().indexOf(t)<0)return;n++;
+var d=document.createElement("div");d.className="c";var s=document.createElement("small");s.textContent=b[1]+" \u2022 "+b[2];var h=document.createElement("h3");h.textContent=b[0];d.append(s,h);g.append(d)});
+if(!n){var p=document.createElement("p");p.className="note";p.textContent="No books found. Try another word or subject.";g.append(p)}}
+$("s").oninput=books;cats();books();
+var h=new Date().getHours();$("st").textContent=h>=9&&h<22?"Open now, until 10 PM":"Closed now, opens 9 AM";
+
+/* ============ AI LIBRARIAN (Anthropic API) ============ */
+var API_KEY = localStorage.getItem("saddar_api_key") || "";
+var busy = false;
+
+/* Key set karne ka simple prompt (sirf ek dafa) */
+function ensureKey(){
+  if(API_KEY) return true;
+  var k = prompt("Apni Anthropic API key daalein (sk-ant-...).\nYeh sirf aap ke browser mein save hogi:");
+  if(k && k.trim()){
+    API_KEY = k.trim();
+    localStorage.setItem("saddar_api_key", API_KEY);
+    return true;
+  }
+  return false;
+}
+
+$("b").onclick = async function(){
+  var v = $("q").value.trim();
+  if(!v || busy) return;
+  if(!ensureKey()){
+    $("nt").textContent = "API key ke bina AI librarian kaam nahi karega.";
+    return;
+  }
+
+  busy = true;
+  $("b").disabled = true;
+  var a = $("ans");
+  a.hidden = false;
+  a.textContent = "Looking through the shelves…";
+  $("nt").textContent = "";
+
+  try{
+    var res = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        "x-api-key": API_KEY,
+        "anthropic-version": "2023-06-01",
+        "anthropic-dangerous-direct-browser-access": "true"
+      },
+      body: JSON.stringify({
+        model: "claude-sonnet-4-5-20250929",   // ya claude-haiku-4-5-20251001 (sasta)
+        max_tokens: 300,
+        system: "You are the friendly librarian of The Saddar Study Library in Hyderabad, Sindh. Answer the student in simple English in under 120 words, and suggest one topic to read next.",
+        messages: [{ role: "user", content: v }]
+      })
+    });
+
+    if(!res.ok){
+      var err = await res.text();
+      throw new Error("HTTP " + res.status + ": " + err);
+    }
+
+    var data = await res.json();
+    // Claude response: content array of blocks
+    var text = (data.content || []).map(function(c){ return c.text || ""; }).join("");
+    a.textContent = text || "Librarian ne jawab nahi diya.";
+
+  }catch(x){
+    console.error(x);
+    a.textContent = "Sorry, the librarian could not answer.\n" + x.message;
+  }
+
+  busy = false;
+  $("b").disabled = false;
+};
+
+$("q").onkeydown = function(e){ if(e.key === "Enter") $("b").onclick(); };
+
+/* Key bhoolne ka option (optional) */
+$("nt").textContent = API_KEY
+  ? "API key saved. Aap 'Ask' dabayein."
+  : "Pehli dafa 'Ask' dabane par aap se API key maangi jayegi.";
+
+/* ============ VISIT FORM ============ */
+$("vf").onsubmit=function(e){e.preventDefault();var n=$("vn").value.trim()||"friend";var o=$("ok");o.hidden=false;o.textContent="Thank you, "+n+". We have noted your interest in "+$("vp").value.toLowerCase()+". This sample form does not send data anywhere yet."};
+</script>
+</body>
+  </html>
